@@ -1,18 +1,31 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --marinho: #102D4F;
+    --marinho-escuro: #0B2038;
+    --azul-ceu: #DCEEFF;
+    --azul-medio: #2676B8;
+
+    --laranja: #F59E0B;
+    --laranja-escuro: #D97706;
+
+    --cinza-claro: #F4F6F8;
+    --branco: #FFFFFF;
+    --texto: #202B38;
+}
 
 * {
     font-family: 'Poppins', sans-serif;
 }
 
-
 .navegacao {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #123B65;
-    padding: 20px;
+    background-color: var(--marinho);
+    padding: 10px;
 }
-
 
 .navegacao img {
     width: 300px;
@@ -34,43 +47,35 @@
 
 .Nav a {
     text-decoration: none;
-    color: #ffffff;
+    color: var(--branco);
+    transition: 0.3s;
 }
 
 .Nav a:hover {
-    color: #ffffffa6;
-
+    color: var(--laranja);
 }
 
-.navegacao button {
-    border-radius: 6px;
-    background-color: #2563EB;
-    border: none;
-    padding: 10px 10px;
-    transition: 0.3s ease;
-    color: white;
-}
-
-.navegacao button:hover{
-    background-color: #2564ebcb;
-}
-
-.pagina-principal {
-    background-color: #56B4E9;
-    color: var(--cor-texto);
-    padding: 40px;
-}
-
+.navegacao button,
 .pagina-principal button {
     border-radius: 6px;
     border: none;
-    background-color: #2563EB;
-    color: white;
-    padding: 6px 6px;
+    background-color: var(--laranja);
+    color: #111111;
+    font-weight: 600;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
+.navegacao button:hover,
 .pagina-principal button:hover {
-    background-color: #2564ebcb;
+    background-color: var(--laranja-escuro);
+}
+
+.pagina-principal {
+    background-color: var(--azul-ceu);
+    color: var(--texto);
+    padding: 40px;
 }
 
 .pagina-principal img {
@@ -84,31 +89,33 @@
 }
 
 .pagina-explicativa {
-    background-color: #1D65A6;
+    background-color: var(--cinza-claro);
+    color: var(--texto);
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
 }
 
 .paragrafos-explicativa {
-    background-color: #1D65A6;
+    background-color: var(--cinza-claro);
+    color: var(--texto);
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
 }
 
 .pagina-modalidades {
-    background-color: #203A5F;
-    color: black;
+    background-color: var(--marinho-escuro);
+    color: var(--branco);
 }
 
 .Modalidades-img {
-    display: grid !important;
-    grid-template-columns: repeat(4, 1fr) !important;
-    gap: 15px;
-    width: 100%;
-    padding: 0;
-    margin: 20px 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
     list-style: none;
 }
 
@@ -132,15 +139,15 @@
 }
 
 .gal-img figcaption {
-    background: #444;
-    color: white;
+    background: var(--azul-medio);
+    color: var(--branco);
     text-align: center;
     padding: 12px;
 }
 
 @media (max-width: 768px) {
     .Modalidades-img {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -153,34 +160,36 @@
 .matricule-se {
     display: flex;
     justify-content: space-between;
-    background-color: #4682B4;
-    border: 1px solid #cccccc;
+    align-items: center;
+    background-color: var(--laranja);
+    color: #111111;
     margin: 20px;
     padding: 20px;
-    border-radius: 5px;
-    color: black;
+    border-radius: 8px;
 }
 
 .matricule-se button {
-    justify-content: flex-end;
     border-radius: 6px;
     border: none;
-    background-color: #2563EB;
-    color: white;
-    padding: 6px 6px;
+    background-color: var(--marinho);
+    color: var(--branco);
+    font-weight: 600;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
 .matricule-se button:hover {
-    background-color: #2564ebcb;
+    background-color: var(--marinho-escuro);
 }
 
 .footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color:#123B65;
+    background-color: var(--marinho);
     padding: 25px 40px;
-    color: white;
+    color: var(--branco);
 }
 
 .footer nav {
@@ -203,10 +212,10 @@
 
 .footer a {
     text-decoration: none;
-    color: white;
+    color: var(--branco);
     transition: 0.3s;
 }
 
 .footer a:hover {
-    color: #83D0FF;
+    color: var(--laranja);
 }

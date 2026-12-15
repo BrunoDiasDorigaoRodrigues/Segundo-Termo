@@ -4,15 +4,32 @@
     font-family: 'Poppins', sans-serif;
 }
 
+:root {
+    --marinho: #102D4F;
+    --marinho-escuro: #0B2038;
+    --azul-ceu: #DCEEFF;
+    --azul-medio: #2676B8;
+
+    --laranja: #F59E0B;
+    --laranja-escuro: #D97706;
+
+    --cinza-claro: #F4F6F8;
+    --branco: #FFFFFF;
+    --texto: #202B38;
+}
 
 .navegacao {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #123B65;
-    padding: 20px;
+    background-color: var(--marinho);
+    padding: 10px;
 }
-
+.navegacao li {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
 
 .navegacao img {
     width: 300px;
@@ -34,23 +51,46 @@
 
 .Nav a {
     text-decoration: none;
-    color: #ffffff;
+    color: var(--branco);
+    transition: 0.3s;
 }
 
 .Nav a:hover {
-    color: #ffffffa6;
-
+    color: var(--laranja);
 }
 
-.navegacao button {
-    border-radius: 6px;
-    background-color: #2563EB;
+.matricula-texto {
+    background-color: #CCCCCC;
+    padding: 20px;
+}
+
+.matricula-texto h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.matricula-texto p {
+    display: flex;
+    justify-content: center;
+}
+
+.matricula {
+    background-color: #DCEEFF;
+    padding: 50px;
+}
+
+.matricula h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.matricula form {
+    display: grid;
+    grid-template-columns: repeat(3
+    4, 2fr);
+    border-radius: 5px;
     border: none;
-    padding: 10px 10px;
-    transition: 0.3s ease;
-    color: white;
-}
-
-.navegacao button:hover{
-    background-color: #2564ebcb;
+    height: 500px;
+    width: 500px;
+    margin: 0 auto;
 }
