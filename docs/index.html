@@ -1,0 +1,481 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CT BlueForce | Centro de Treinamento de Alta Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">CT <strong>SKILL CENTER
+</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">O Centro</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#horarios">Horários</a>
+        <a href="#planos">Planos</a>
+        <button class="btn btn-primary btn-sm" onclick="abrirModal('Aula Experimental')">Agendar Aula</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">ALTA PERFORMANCE & SAÚDE</span>
+      <h1>Supere seus limites no melhor ambiente de treino.</h1>
+      <p>Estrutura completa, acompanhamento profissional individualizado e metodologia comprovada para você atingir resultados reais.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="abrirModal('Aula Experimental Gratuita')">Agendar Aula Experimental</button>
+        <a href="#planos" class="btn btn-outline">Conhecer Planos</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>+1.200m²</strong>
+          <span>Área de Treino</span>
+        </div>
+        <div class="stat-item">
+          <strong>+15</strong>
+          <span>Treinadores Especialistas</span>
+        </div>
+        <div class="stat-item">
+          <strong>05h às 23h</strong>
+          <span>Funcionamento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="sobre" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">NOSSA ESTRUTURA</span>
+        <h2>Por que treinar no CT BlueForce?</h2>
+        <p>Unimos tecnologia, equipamentos importados e metodologia científica para todos os níveis de condicionamento.</p>
+      </div>
+
+
+
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-icon">🏋️</div>
+          <h3>Equipamentos de Ponta</h3>
+          <p>Maquinário biomecânico de última geração, área de peso livre olímpica e pista de sprint indoor.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Avaliação Física Completa</h3>
+          <p>Bioimpedância e testes funcionais periódicos para acompanhar sua evolução com dados reais.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Acompanhamento Próximo</h3>
+          <p>Turmas reduzidas e professores presentes em todas as estações garantindo execução segura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modalidades" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TREINAMENTO</span>
+        <h2>Nossas Modalidades</h2>
+        <p>Escolha o programa ideal para o seu objetivo físico e esportivo.</p>
+      </div>
+
+
+
+
+      <div class="grid-3">
+        <div class="modality-card">
+          <div class="modality-header">
+            <span class="modality-badge">Força & Hipertrofia</span>
+            <h3>Musculação & Performance</h3>
+          </div>
+          <p>Periodização individualizada focada em ganho de massa muscular, força máxima e definição.</p>
+          <ul class="check-list">
+            <li>Ficha digital atualizada</li>
+            <li>Área exclusiva de levantamento</li>
+            <li>Suporte técnico integral</li>
+          </ul>
+        </div>
+
+
+
+
+        <div class="modality-card">
+          <div class="modality-header">
+            <span class="modality-badge">Condicionamento</span>
+            <h3>Cross Training</h3>
+          </div>
+          <p>Treinos dinâmicos de alta intensidade combinando ginástica, levantamento de peso e cardio.</p>
+          <ul class="check-list">
+            <li>Aulas de 60 minutos</li>
+            <li>Adaptação para iniciantes</li>
+            <li>Comunidade motivadora</li>
+          </ul>
+        </div>
+
+
+
+
+        <div class="modality-card">
+          <div class="modality-header">
+            <span class="modality-badge">Agilidade & Defesa</span>
+            <h3>Artes Marciais & Funcional</h3>
+          </div>
+          <p>Aulas de Muay Thai, Jiu-Jitsu e condicionamento atlético para queima calórica e foco mental.</p>
+          <ul class="check-list">
+            <li>Tatame olímpico amortecido</li>
+            <li>Turmas masculinas, femininas e kids</li>
+            <li>Mestres graduados</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="horarios" class="section bg-dark-blue">
+    <div class="container">
+      <div class="section-header text-white">
+        <span class="section-tag light">PROGRAMAÇÃO</span>
+        <h2>Grade de Horários</h2>
+        <p>Filtre por dia da semana ou modalidade para encontrar o melhor horário para você.</p>
+      </div>>
+      <div class="schedule-filters">
+        <select id="filtroDia" class="filter-select" onchange="filtrarHorarios()">
+          <option value="todos">Todos os Dias</option>
+          <option value="Segunda">Segunda-feira</option>
+          <option value="Terça">Terça-feira</option>
+          <option value="Quarta">Quarta-feira</option>
+          <option value="Quinta">Quinta-feira</option>
+          <option value="Sexta">Sexta-feira</option>
+        </select>
+
+
+
+
+        <select id="filtroModalidade" class="filter-select" onchange="filtrarHorarios()">
+          <option value="todas">Todas as Modalidades</option>
+          <option value="Cross Training">Cross Training</option>
+          <option value="Funcional">Funcional</option>
+          <option value="Muay Thai">Muay Thai</option>
+          <option value="Jiu-Jitsu">Jiu-Jitsu</option>
+        </select>
+      </div>
+      <div class="table-responsive">
+        <table class="schedule-table" id="tabelaHorarios">
+          <thead>
+            <tr>
+              <th>Horário</th>
+              <th>Dia</th>
+              <th>Modalidade</th>
+              <th>Treinador</th>
+              <th>Vagas</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-dia="Segunda" data-modalidade="Cross Training">
+              <td><strong>07:00</strong></td>
+              <td>Segunda</td>
+              <td>Cross Training</td>
+              <td>Prof. Ricardo</td>
+              <td><span class="status-ok">4 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Cross Training - Segunda 07:00')">Reservar</button></td>
+            </tr>
+            <tr data-dia="Segunda" data-modalidade="Muay Thai">
+              <td><strong>18:30</strong></td>
+              <td>Segunda</td>
+              <td>Muay Thai</td>
+              <td>Mestre Bruno</td>
+              <td><span class="status-ok">6 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Muay Thai - Segunda 18:30')">Reservar</button></td>
+            </tr>
+            <tr data-dia="Terça" data-modalidade="Funcional">
+              <td><strong>08:00</strong></td>
+              <td>Terça</td>
+              <td>Funcional</td>
+              <td>Profa. Camila</td>
+              <td><span class="status-ok">5 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Funcional - Terça 08:00')">Reservar</button></td>
+            </tr>
+            <tr data-dia="Quarta" data-modalidade="Cross Training">
+              <td><strong>19:00</strong></td>
+              <td>Quarta</td>
+              <td>Cross Training</td>
+              <td>Prof. Ricardo</td>
+              <td><span class="status-low">2 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Cross Training - Quarta 19:00')">Reservar</button></td>
+            </tr>
+            <tr data-dia="Quinta" data-modalidade="Jiu-Jitsu">
+              <td><strong>20:00</strong></td>
+              <td>Quinta</td>
+              <td>Jiu-Jitsu</td>
+              <td>Mestre André</td>
+              <td><span class="status-ok">8 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Jiu-Jitsu - Quinta 20:00')">Reservar</button></td>
+            </tr>
+            <tr data-dia="Sexta" data-modalidade="Funcional">
+              <td><strong>17:30</strong></td>
+              <td>Sexta</td>
+              <td>Funcional</td>
+              <td>Profa. Camila</td>
+              <td><span class="status-ok">7 vagas</span></td>
+              <td><button class="btn btn-primary btn-xs" onclick="abrirModal('Funcional - Sexta 17:30')">Reservar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">INVESTIMENTO</span>
+        <h2>Planos Flexíveis</h2>
+        <p>Sem taxas escondidas. Escolha o plano que melhor se adapta à sua rotina.</p>
+      </div>
+
+
+
+
+      <div class="grid-3 pricing-grid">
+        <!-- Plano Mensal -->
+        <div class="price-card">
+          <h3>Plano Mensal</h3>
+          <p class="price-desc">Ideal para começar sem compromisso de longo prazo.</p>
+          <div class="price-value">
+            <span class="currency">R$</span>
+            <span class="amount">149</span>
+            <span class="period">/mês</span>
+          </div>
+          <ul class="check-list">
+            <li>Acesso livre à musculação</li>
+            <li>Avaliação física inicial</li>
+            <li>App de treinos exclusivo</li>
+          </ul>
+          <button class="btn btn-outline-blue btn-full" onclick="abrirModal('Plano Mensal - R$ 149/mês')">Selecionar Plano</button>
+        </div>
+
+        <div class="price-card featured">
+          <div class="popular-badge">MAIS ESCOLHIDO</div>
+          <h3>Plano Elite Anual</h3>
+          <p class="price-desc">Acesso ilimitado a todas as modalidades e benefícios VIP.</p>
+          <div class="price-value">
+            <span class="currency">R$</span>
+            <span class="amount">109</span>
+            <span class="period">/mês</span>
+          </div>
+          <ul class="check-list">
+            <li>Musculação + Todas as aulas coletivas</li>
+            <li>Avaliação física a cada 60 dias</li>
+            <li>Direito a 2 convites mensais para amigos</li>
+            <li>Camiseta oficial CT BlueForce</li>
+          </ul>
+          <button class="btn btn-primary btn-full" onclick="abrirModal('Plano Elite Anual - R$ 109/mês')">Assinar Plano Elite</button>
+        </div>
+
+        <div class="price-card">
+          <h3>Plano Trimestral</h3>
+          <p class="price-desc">Equilíbrio perfeito para consolidar seus resultados.</p>
+          <div class="price-value">
+            <span class="currency">R$</span>
+            <span class="amount">129</span>
+            <span class="period">/mês</span>
+          </div>
+          <ul class="check-list">
+            <li>Acesso livre à musculação</li>
+            <li>1 modalidade coletiva inclusa</li>
+            <li>Avaliação física a cada 90 dias</li>
+          </ul>
+          <button class="btn btn-outline-blue btn-full" onclick="abrirModal('Plano Trimestral - R$ 129/mês')">Selecionar Plano</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">CT <strong>SKILL CENTER</strong></span>
+        </div>
+        <p>Transformando vidas através do esporte, disciplina e treinamento de alto nível.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>📍 Av. Principal, 1500 - Centro</p>
+        <p>📞 (11) 99999-0000</p>
+        <p>✉️ contato@ctskillcenter.com.br</p>
+      </div>
+      <div>
+        <h4>Horário de Funcionamento</h4>
+        <p>Segunda a Sexta: 05:00 às 23:00</p>
+        <p>Sábados: 08:00 às 16:00</p>
+        <p>Domingos e Feriados: 09:00 às 13:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CT Skill Center. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalMatricula">
+    <div class="modal-box">
+      <button class="modal-close" onclick="fecharModal()">&times;</button>
+      <span class="section-tag">INSCRIÇÃO RÁPIDA</span>
+      <h3>Garanta sua vaga</h3>
+      <p id="modalSubtitulo" class="modal-subtitle">Preencha seus dados abaixo e nossa equipe entrará em contato.</p>
+
+
+
+
+      <form id="formMatricula" onsubmit="enviarFormulario(event)">
+        <div class="form-group">
+          <label for="interesse">Opção Selecionada</label>
+          <input type="text" id="interesse" readonly class="form-control readonly">
+        </div>
+
+
+
+
+        <div class="form-group">
+          <label for="nome">Nome Completo *</label>
+          <input type="text" id="nome" required placeholder="Digite seu nome" class="form-control">
+        </div>
+
+
+
+
+        <div class="form-group">
+          <label for="telefone">WhatsApp *</label>
+          <input type="tel" id="telefone" required placeholder="(00) 00000-0000" class="form-control">
+        </div>
+
+
+
+
+        <div class="form-group">
+          <label for="objetivo">Principal Objetivo</label>
+          <select id="objetivo" class="form-control">
+            <option value="Hipertrofia">Ganho de Massa Muscular</option>
+            <option value="Emagrecimento">Emagrecimento e Definição</option>
+            <option value="Condicionamento">Condicionamento Físico</option>
+            <option value="Artes Marciais">Artes Marciais / Defesa Pessoal</option>
+          </select>
+        </div>
+
+
+
+
+        <button type="submit" class="btn btn-primary btn-full">Confirmar Solicitação</button>
+      </form>
+
+
+
+
+      <div id="mensagemSucesso" class="success-box" style="display: none;">
+        <div class="success-icon">✓</div>
+        <h4>Solicitação Confirmada!</h4>
+        <p>Recebemos seus dados. Um de nossos consultores enviará uma mensagem no seu WhatsApp em instantes.</p>
+        <button class="btn btn-outline-blue btn-full" onclick="fecharModal()">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+
+
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    function filtrarHorarios() {
+      const diaSelecionado = document.getElementById('filtroDia').value;
+      const modSelecionada = document.getElementById('filtroModalidade').value;
+      const linhas = document.querySelectorAll('#tabelaHorarios tbody tr');
+
+
+
+
+      linhas.forEach(linha => {
+        const diaLinha = linha.getAttribute('data-dia');
+        const modLinha = linha.getAttribute('data-modalidade');
+
+
+
+
+        const correspondeDia = (diaSelecionado === 'todos' || diaDiaMatch(diaSelecionado, diaLinha));
+        const correspondeMod = (modSelecionada === 'todas' || modSelecionada === modLinha);
+
+
+
+
+        if (correspondeDia && correspondeMod) {
+          linha.style.display = '';
+        } else {
+          linha.style.display = 'none';
+        }
+      });
+    }
+
+
+
+
+    function diaDiaMatch(filtro, valor) {
+      return filtro === valor;
+    }
+
+    const modal = document.getElementById('modalMatricula');
+    const inputInteresse = document.getElementById('interesse');
+    const formMatricula = document.getElementById('formMatricula');
+    const mensagemSucesso = document.getElementById('mensagemSucesso');
+
+
+
+
+    function abrirModal(opcao) {
+      inputInteresse.value = opcao;
+      formMatricula.style.display = 'block';
+      mensagemSucesso.style.display = 'none';
+      modal.classList.add('open');
+    }
+
+
+
+
+    function fecharModal() {
+      modal.classList.remove('open');
+      formMatricula.reset();
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) fecharModal();
+    });
+
+    function enviarFormulario(event) {
+      event.preventDefault();
+      formMatricula.style.display = 'none';
+      mensagemSucesso.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
